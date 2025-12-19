@@ -7,7 +7,7 @@ module Skittles
 
   craftRecipe MakeCuredMeat
   {
-    timedAction = MixingBowl,
+    timedAction = SliceMeat,
     Time = 30,
     onCreate = AdjustStates,
     onTest = TryMeat,
@@ -16,7 +16,7 @@ module Skittles
     category = Cooking,
     inputs
 		{
-			item 60 [Base.Pork;Base.Beef;Base.Venison;Base.FishFillet] flags[InheritFoodAge] mappers[meatType],
+			item 1 [Base.Pork;Base.Beef;Base.Venison;Base.FishFillet] mode:destroy flags[InheritFoodAge;ItemCount] mappers[meatType],
       item 5 [Base.Salt],
 		}
 		outputs

@@ -7,9 +7,8 @@ module Skittles
   
   item CuredPork
   {
-    DisplayName = Cured Pork,
     DisplayCategory = Food,
-    Type = Food,
+    ItemType = base:food,
     Weight = 0.5,
 		Icon = PorkLoin,
     BadCold = false,
@@ -37,9 +36,8 @@ module Skittles
 
   item CuredBeef
   {
-    DisplayName = Cured Beef,
     DisplayCategory = Food,
-    Type = Food,
+    ItemType = base:food,
     Weight = 0.5,
     Icon = BeefLoin,
     BadCold = false,
@@ -67,9 +65,8 @@ module Skittles
 	
  	item CuredVenison
   {
-    DisplayName = Cured Venison,
     DisplayCategory = Food,
-    Type = Food,
+    ItemType = base:food,
     Weight = 0.5,
     Icon = Venison,
     BadCold = false,
@@ -97,9 +94,9 @@ module Skittles
 
   item CuredFish
   {
-		DisplayName = Cured Fish,
+
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.2,
 		Icon = FishFillet,
 		BadCold = false,
@@ -127,9 +124,8 @@ module Skittles
  
 	item Pemmican
 	{
-		DisplayName = Pemmican,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.5,
 		Icon = MincedMeat,
 		BadCold = false,
@@ -155,9 +151,8 @@ module Skittles
 
   item CannedPork
 	{
-		DisplayName = Jar of Pork,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.8,
 		Icon = JarBrown,
 		DaysFresh = 365,
@@ -173,14 +168,13 @@ module Skittles
 		Carbohydrates = 0,
 		Lipids = 12,
 		Proteins = 45,
-		Tags = HasMetal;HideHungerChange;SpawnCooked,
+		Tags = base:HasMetal;base:HideHungerChange;base:SpawnCooked,
 	}
 
   item CannedPork_Open
 	{
-		DisplayName = Opened Jar of Pork,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.8,
 		Icon = JarBrown,
 		/*DaysFresh = 60,
@@ -200,15 +194,14 @@ module Skittles
 		Carbohydrates = 0,
 		Lipids = 12,
 		Proteins = 40,
-		Tags = HasMetal,
+		Tags = base:HasMetal,
 		EatType = candrink,
 	}
 
   item CannedBeef
 	{
-		DisplayName = Jar of Beef,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.8,
 		Icon = JarBrown,
 		DaysFresh = 365,
@@ -224,14 +217,13 @@ module Skittles
 		Carbohydrates = 0,
 		Lipids = 18.7,
 		Proteins = 55.0,
-		Tags = HasMetal;HideHungerChange;SpawnCooked,
+		Tags = base:HasMetal;base:HideHungerChange;base:SpawnCooked,
 	}
 
   item CannedBeef_Open
 	{
-		DisplayName = Opened Jar of Beef,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.8,
 		Icon = JarBrown,
 		/*DaysFresh = 60,
@@ -256,9 +248,8 @@ module Skittles
 
   item CannedVenison
 	{
-		DisplayName = Jar of Venison,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.8,
 		Icon = JarBrown,
 		DaysFresh = 365,
@@ -274,14 +265,13 @@ module Skittles
 		Carbohydrates = 0,
 		Lipids = 18.7,
 		Proteins = 55.0,
-		Tags = HasMetal;HideHungerChange;SpawnCooked,
+		Tags = base:HasMetal;base:HideHungerChange;base:SpawnCooked,
 	}
 
   item CannedVenison_Open
 	{
-		DisplayName = Opened Jar of Venison,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.8,
 		Icon = JarBrown,
 		/*DaysFresh = 60,
@@ -306,9 +296,8 @@ module Skittles
 
   item CannedFish
 	{
-		DisplayName = Jar of Fish,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.5,
 		Icon = JarBrown,
 		DaysFresh = 365,
@@ -324,14 +313,13 @@ module Skittles
 		Carbohydrates = 1,
 		Lipids = 18,
 		Proteins = 35.0,
-		Tags = HasMetal;HideHungerChange;SpawnCooked,
+		Tags = base:HasMetal;base:HideHungerChange;base:SpawnCooked,
 	}
 
   item CannedFish_Open
 	{
-		DisplayName = Opened Jar of Fish,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.5,
 		Icon = JarBrown,
 		/*DaysFresh = 60,
@@ -356,9 +344,8 @@ module Skittles
 
 	item SaltRock
 	{
-		DisplayName = Salt Rock,
 		DisplayCategory = Material,
-		Type = Normal,
+		ItemType = base:normal,
 		Weight = 0.2,
 		Icon=	SaltRock,
 		WorldStaticModel = SaltRock,
@@ -367,9 +354,8 @@ module Skittles
 
 	item MashedBerries
 	{
-		DisplayName = Mashed Berries,
 		DisplayCategory = Food,
-		Type = Food,
+		ItemType = base:food,
 		Weight = 0.4,
 		Icon = MashedBerry,
 		DaysFresh = 6,

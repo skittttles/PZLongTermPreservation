@@ -7,7 +7,7 @@ module Skittles
 
   craftRecipe MakeCuredMeat
   {
-    timedAction = MixingBowl,
+    timedAction = SliceMeat,
     Time = 30,
     onCreate = AdjustStates,
     onTest = TryMeat,
@@ -16,7 +16,7 @@ module Skittles
     category = Cooking,
     inputs
 		{
-			item 60 [Base.Pork;Base.Beef;Base.Venison;Base.FishFillet] flags[InheritFoodAge] mappers[meatType],
+			item 1 [Base.Pork;Base.Beef;Base.Venison;Base.FishFillet] mode:destroy flags[InheritFoodAge;ItemCount] mappers[meatType],
       item 5 [Base.Salt],
 		}
 		outputs
@@ -41,9 +41,9 @@ module Skittles
     category = Cooking,
     inputs
     {
-      item 40 [Base.Pork;Base.Beef;Base.Venison],
-      item 20 [Base.Lard],
-      item 10 [Base.BerryGeneric1;Base.BerryGeneric2;Base.BerryGeneric3;Base.BerryGeneric4;Base.BerryGeneric5;Base.BeautyBerry;Base.BerryBlack;Base.BerryBlue],
+      item 1 [Base.Pork;Base.Beef;Base.Venison] mode:destroy,
+      item 2 [Base.Lard] mode:destroy,
+      item 4 [Base.BerryGeneric1;Base.BerryGeneric2;Base.BerryGeneric3;Base.BerryGeneric4;Base.BerryGeneric5;Base.BeautyBerry;Base.BerryBlack;Base.BerryBlue] flags[ItemCount] mode:destroy,
     }
     outputs
     {
@@ -60,9 +60,9 @@ module Skittles
     category = Cooking,
     inputs
     {
-      item 1 tags[DullKnife;SharpKnife;MeatCleaver] mode:keep flags[MayDegradeLight],
-      item 35 [Base.Pork],
-      item 1 [Base.Saucepan] mode:keep,
+      item 1 tags[Base.DullKnife;Base.SharpKnife;Base.MeatCleaver] mode:keep flags[MayDegradeLight],
+      item 2 [Base.Pork] flags[ItemCount],
+      item 1 [Base.PanForged;Base.Pan;Base.Saucepan;Base.SaucepanCopper;Base.Pot;Base.PotForged] mode:keep,
     }
     outputs
     {
@@ -80,9 +80,9 @@ module Skittles
     category = Cooking,
     inputs
     {
-      item 1 [Base.EmptyJar],
-      item 1 [Base.JarLid],
-      item 50 [Base.Pork;Base.Beef;Base.Venison;Base.FishFillet] mappers[meatType],
+      item 1 [Base.EmptyJar;Base.JarCrafted] mode:destroy,
+      item 1 [Base.JarLid] mode:destroy,
+      item 1 [Base.Pork;Base.Beef;Base.Venison;Base.FishFillet] mappers[meatType],
 			item 2.0 tags[Vinegar],
 			item 1.0 [Base.Salt],
 			item 1 [*],
@@ -156,7 +156,7 @@ module Skittles
 		{
 
 			item 1 tags[MortarPestle] mode:keep,
-			item 20 [Base.BerryGeneric1;Base.BerryGeneric2;Base.BerryGeneric3;Base.BerryGeneric4;Base.BerryGeneric5;Base.BeautyBerry;Base.BerryBlack;Base.BerryBlue],
+			item 4 [Base.BerryGeneric1;Base.BerryGeneric2;Base.BerryGeneric3;Base.BerryGeneric4;Base.BerryGeneric5;Base.BeautyBerry;Base.BerryBlack;Base.BerryBlue] flags[ItemCount] mode:destroy,
 		}
 		outputs
 		{
